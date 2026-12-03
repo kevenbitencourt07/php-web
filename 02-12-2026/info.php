@@ -12,17 +12,10 @@
             <p>Ofetas de produtos eletrônicos</p>
         </header>
 
-        <nav>
-            <a href="#inicio">Início</a>
-            <a href="#sobre">Sobre</a>
-            <a href="#servicos">Serviços</a>
-            <a href="#contato">Contato</a>
-        </nav>
-
         <main>
             <div class="card">
                 <h2>Produtos Disponíveis</h2>
-
+                
                 <?php
                     // Cria uma array com os nomes dos produtos
                     $produtos = ["Notebook", "Smartphone", "Tablet", "Fones de ouvido"];
@@ -71,14 +64,9 @@
                 ?>
 
                 <p><strong>Estoque: </strong> <?= $mensagem ?></p>
+                <a href="index.php">Voltar para Home</a>
             </div>
         </main>
         
-        <footer>
-            <p>&copy; 2026 - Minha Página</p>
-            <p>Todos os direitos reservados.</p>
-            <p>Desenvolvido por <a href="#">Seu Nome</a></p>
-        </footer>
-
     </body>
 </html>
