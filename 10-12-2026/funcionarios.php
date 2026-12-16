@@ -58,6 +58,8 @@
                 <a href="index.php">Ir para página Departamentos</a>
                 <br>
                 <a href="clientes.php">Ir para página Clientes</a>
+                <br>
+                <a href="vendas.php">Ir para página Vendas</a>
             </div>
         </main>
     </body>
